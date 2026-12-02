@@ -3,12 +3,12 @@
 Entry for the make.fun bounty
 u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b.
 
-The entry is a single one-line review, 120 characters long. Running this
-script writes that exact line to /output/entry.txt as UTF-8 with no
-trailing newline.
+The entry is a single one-line review, 122 characters long (rev2, D10).
+Running this script writes that exact line to /output/entry.txt as UTF-8
+with no trailing newline.
 """
 
-LINE = "One star: gravity works perfectly until you drop your phone, then it works overtime, in front of witnesses, on concrete."
+LINE = "One star: the landlord fitted one bulb for the whole planet, it burns out every night, and the replacement takes 12 hours."
 
 
 def main():
